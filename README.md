@@ -10,7 +10,7 @@ To run the project on your local machine, follow these steps:
 
 ```sh
 # Clone the repository
-git clone https://github.com/Manash-7732/Assignment.git
+git clone https://github.com/shreyahunnur2004/calendar_of_Events
 
 # Navigate into the project directory
 cd FALM
